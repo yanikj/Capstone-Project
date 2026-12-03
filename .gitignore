@@ -167,3 +167,39 @@ Notebooks/Azure.ipynb
 .idea/misc.xml
 .idea/inspectionProfiles/profiles_settings.xml
 .idea/GenAI4Humanists.iml
+
+
+#-------Project Specific gitignore-------
+# Environment & Secrets
+.env
+*.env
+.env.local
+
+# Copyright-protected PDF Book Sources (Do NOT share / push)
+sources/*
+!sources/.gitkeep
+sources_2/
+*.pdf
+
+# Pipeline Cache & Outdated Output
+output/*
+!output/.gitkeep
+outdated_output/
+
+# Python Cache, Bytecode & Local Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+.pytest_cache/
+
+# Excel & Evaluation Spreadsheets
+*.xlsx
+*.xls
+
+# Temporary & IDE Files
+.gemini/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
